@@ -1,0 +1,4 @@
+{
+  "item.minecraft.smithing_template.armor_trim.applies_to": "Armor, Cannon, Burst-Cannon, Spewer",
+  "item.minecraft.smithing_template.armor_trim.base_slot_description": "Add armor, a cannon, a burst-cannon or a spewer"
+}
