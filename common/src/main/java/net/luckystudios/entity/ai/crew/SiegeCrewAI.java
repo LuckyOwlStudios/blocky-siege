@@ -66,7 +66,7 @@ import java.util.WeakHashMap;
 
 /**
  * Lets mobs in the {@code blockysiege:siege_crew} entity tag (Pillagers and Piglins by default) crew the Cannon,
- * Burst Cannon and Spewer.
+ * Burster and Spewer.
  * <p>
  * Called at the start of every {@code Mob#serverAiStep}. While a mob walks to a weapon or operates one, this
  * returns true and the mob's own goals or brain are paused, so nothing else pulls it away. Only movement, look
@@ -102,7 +102,7 @@ public final class SiegeCrewAI {
     private static final double MOUNT_DISTANCE = 2.2;
     private static final double BAIL_DISTANCE = 3.5;
     private static final double CANNON_MIN_RANGE = 6.0;
-    /** How far out crews engage with cannons and burst cannons. Well past a mob's own 16 to 32 block senses. */
+    /** How far out crews engage with cannons and bursters. Well past a mob's own 16 to 32 block senses. */
     private static final double CANNON_RANGE = 48.0;
     /** Spewer crews open up from 18 blocks, a little inside the spewer's roughly 20-block reach. */
     private static final double SPEWER_RANGE = 18.0;

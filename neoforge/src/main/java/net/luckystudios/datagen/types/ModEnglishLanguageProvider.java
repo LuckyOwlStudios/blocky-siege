@@ -26,7 +26,7 @@ public class ModEnglishLanguageProvider extends LanguageProvider {
 
         add(ModBlocks.CANNON.get(), "Cannon");
         add("block.blockysiege.cannon.description", "Shoots any Block");
-        add(ModBlocks.MULTI_CANNON.get(), "Burst-Cannon");
+        add(ModBlocks.MULTI_CANNON.get(), "Burster");
         add("block.blockysiege.multi_cannon.description", "Shoots any Item");
         add(ModBlocks.SPEWER_CANNON.get(), "Spewer");
         add("block.blockysiege.spewer_cannon.description", "Shoots any liquid.");
@@ -44,7 +44,7 @@ public class ModEnglishLanguageProvider extends LanguageProvider {
         add("container.blockysiege.cannon", "Cannon");
         add("container.blockysiege.aim", "Click to Aim");
         add("container.blockysiege.cannon.set_power", "Set Power");
-        add("container.blockysiege.multi_cannon", "Burst-Cannon");
+        add("container.blockysiege.multi_cannon", "Burster");
         add("container.blockysiege.multi_cannon.set_count", "Set Burst Count");
         add("container.blockysiege.spewer_cannon", "Spewer");
         add("container.blockysiege.volley_rack", "Volley Rack");
@@ -93,7 +93,7 @@ public class ModEnglishLanguageProvider extends LanguageProvider {
         add("key.blockysiege.fire_cannon", "Fire Cannon");
 
         add("gamerule.doSiegeWeaponCrews", "Siege weapon crews");
-        add("gamerule.doSiegeWeaponCrews.description", "Pillagers, Vindicators and Piglins man nearby cannons, burst cannons and spewers");
+        add("gamerule.doSiegeWeaponCrews.description", "Pillagers, Vindicators and Piglins man nearby cannons, bursters and spewers");
         add("advancement.blockysiege.summon_crossbow_golem.title", "Iron Sentry");
         add("advancement.blockysiege.summon_crossbow_golem.description", "Build a Crossbow Golem");
         add("gui.blockysiege.crossbow_golem.health", "Health: %s");

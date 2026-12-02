@@ -15,7 +15,7 @@ import net.minecraft.world.phys.EntityHitResult;
 
 /**
  * Generic projectile that flies as whatever item it carries and drops that item when it lands.
- * Used by the burst cannon for items that have no projectile of their own.
+ * Used by the burster for items that have no projectile of their own.
  */
 public class ItemProjectile extends ImprovedProjectileEntity {
 
