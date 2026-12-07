@@ -38,6 +38,8 @@ public final class WeaponTrimMasks {
     private static final java.util.List<String> GENERATED_WEAPONS = java.util.List.of(BURST_CANNON, SPEWER);
     private static final int MASK_SIZE = 128;
     /** Source crop on the armor texture: top left corner and size. */
+    /** Spewer: a 7x7 piece (cut from an 8x8 at the source corner) goes on the top recess at the destination corner. */
+    private static final int SPEWER_SRC_X = 20, SPEWER_SRC_Y = 22, SPEWER_SIZE = 7, SPEWER_DEST_X = 55, SPEWER_DEST_Y = 81;
     private static final int CROP_X = 18, CROP_Y = 21, CROP_W = 12, CROP_H = 9;
 
     private static final Map<String, ResourceLocation> TEXTURES = new HashMap<>();
@@ -142,13 +144,14 @@ public final class WeaponTrimMasks {
         NativeImage mask = new NativeImage(MASK_SIZE, MASK_SIZE, true);
         try {
             if (weapon.equals(SPEWER)) {
-                // 8x8 from (20,22) onto (55,81)
-                for (int j = 0; j < 8; j++) {
-                    for (int i = 0; i < 8; i++) {
-                        int sx = 20 + i, sy = 22 + j;
+                // The spewer's top recess has an odd width, so the 8x8 piece at (20,22) is shrunk to 7x7 by dropping its
+                // middle column and row (the pattern is symmetric, so nothing is lost), then pasted at (55,81).
+                for (int j = 0; j < SPEWER_SIZE; j++) {
+                    for (int i = 0; i < SPEWER_SIZE; i++) {
+                        int sx = SPEWER_SRC_X + i + (i >= 4 ? 1 : 0), sy = SPEWER_SRC_Y + j + (j >= 4 ? 1 : 0);
                         if (sx >= armor.getWidth() || sy >= armor.getHeight()) continue;
                         int pixel = armor.getPixelRGBA(sx, sy);
-                        if ((pixel >>> 24) != 0) put(mask, 55 + i, 81 + j, pixel);
+                        if ((pixel >>> 24) != 0) put(mask, SPEWER_DEST_X + i, SPEWER_DEST_Y + j, pixel);
                     }
                 }
             } else {
