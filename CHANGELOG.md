@@ -27,6 +27,7 @@ Work In Progress section is started.
 
 **Fixed:**
 - Cannonballs (normal and spectral) no longer crash the game when they hit a Dynamic Trees branch or any other block that reads its hardness from its position. ([#70](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/70), fixes [#69](https://github.com/luckyowlstudios/luckys-blocky-siege/issues/69))
+- The game no longer crashes on startup when Blocky Siege is installed together with Lucky's Armory (or any other mod that has a `net.luckystudios.datagen.types` package). The NeoForge data generation code now lives in its own package (`net.luckystudios.blockysiege.datagen`), so the two mods no longer export the same package. Nothing changes in game. (fixes [#76](https://github.com/luckyowlstudios/luckys-blocky-siege/issues/76))
 
 # 7.0.0 (Beta)
 
