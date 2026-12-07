@@ -44,7 +44,7 @@ public class BlockySiegeFabric implements ModInitializer {
         registerTrades();
         net.fabricmc.fabric.api.loot.v3.LootTableEvents.MODIFY.register((key, tableBuilder, source, registries) -> {
             var pool = net.luckystudios.loot.ModChestLoot.poolFor(key.location());
-            if (pool != null) tableBuilder.pool(pool);
+            if (pool != null) tableBuilder.pool(pool.build());
         });
         ResourceManagerHelper.get(PackType.SERVER_DATA).registerReloadListener(new IdentifiableResourceReloadListener() {
             @Override
