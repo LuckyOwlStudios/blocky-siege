@@ -30,7 +30,7 @@ public class NeoForgeConfig {
                 .comment("How much damage cannon's deal.")
                 .define("cannonDamage", BlockySiegeConfig.CANNON_DAMAGE_DEFAULT);
         commonBuilder.pop();
-        commonBuilder.comment("Pillagers and Piglins manning cannons, burst cannons and spewers. Turn the whole feature off with the doSiegeWeaponCrews gamerule.").push(CATEGORY_SIEGE_CREWS);
+        commonBuilder.comment("Pillagers and Piglins manning cannons, bursters and spewers. Turn the whole feature off with the doSiegeWeaponCrews gamerule.").push(CATEGORY_SIEGE_CREWS);
         SIEGE_CREWS_BRING_AMMO = commonBuilder
                 .comment("Whether crews reload empty weapons with their own ammo. When false they only use weapons that are already loaded.")
                 .define("crewsBringAmmo", BlockySiegeConfig.SIEGE_CREWS_BRING_AMMO_DEFAULT);

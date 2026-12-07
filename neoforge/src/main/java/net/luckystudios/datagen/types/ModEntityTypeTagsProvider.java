@@ -36,7 +36,7 @@ public class ModEntityTypeTagsProvider extends EntityTypeTagsProvider {
                 .add(ModEntityTypes.FIREWORK_STAR.get())
         ;
 
-        // Mobs that man cannons, burst cannons and spewers on their own
+        // Mobs that man cannons, bursters and spewers on their own
         tag(ModTags.SIEGE_CREW)
                 .add(EntityType.PILLAGER)
                 .add(EntityType.VINDICATOR)
