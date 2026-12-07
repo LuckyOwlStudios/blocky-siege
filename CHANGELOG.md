@@ -10,9 +10,14 @@ Work In Progress section is started.
 
 | Version                               | Release Date | Type |
 |---------------------------------------|--------------|------|
+| [7.1.0](#7.1.0)                       | `12/07/2026` | Release |
 | [7.0.0 (Beta)](#7.0.0-beta)           | `11/22/2026` | Beta |
 
-# Work In Progress (7.1.0)
+# Work In Progress (7.2.0)
+
+_Nothing yet._
+
+# 7.1.0
 
 **Added:**
 - Soul Bomb cannon ammo (echo shard surrounded by glass). It isn't a projectile: the cannon plays the Warden's sonic charge sound while its fuse burns, and when it fires, a Warden-style sonic boom beam shoots out up to 64 blocks in the aimed direction. The beam hurts everything in its line (ignoring armor), tunnels about three blocks wide through blocks until it runs out of strength (harder blocks use more), and can break through obsidian (at a high cost) but stops at bedrock, reinforced deepslate and other unbreakable blocks. The tunnel is then lined with sculk veins. Mob crews only break the blocks their cannonballs can break, and mobs only break blocks when mob griefing is on. ([#67](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/67))
@@ -21,7 +26,7 @@ Work In Progress section is started.
 - Armor trims for the cannon and the Burster (vanilla patterns and materials; the item icon shows the trim too), applied at a smithing table just like armor: put an armor trim smithing template, a cannon or Burster, and a trim material in the table. The trim shows on the weapon in the material's colors, is kept when the weapon is broken and picked up (it shows in the item tooltip), and can be stripped by right-clicking with shears. ([#72](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/72))
 - Hoppers, droppers and item pipes can insert arrows, fireworks and other valid ammo into a crossbow golem's base (nothing can be pulled back out). ([#74](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/74))
 - Crossbow golems now drop 1 to 4 iron nuggets and 0 to 2 arrows when they are killed (Looting adds more). The crossbow and ammo inside the golem still always drop, as before. ([#75](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/75))
-- The fort banner pattern can now be found in survival: it has a 10% chance to appear in bastion remnant chests (other and treasure) and nether fortress chests, added on top of the vanilla loot. ([#80](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/81))
+- The fort banner pattern can now be found in survival: it has a 10% chance to appear in bastion remnant chests (other and treasure) and nether fortress chests, added on top of the vanilla loot. ([#81](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/81))
 
 **Changed:**
 - The burst cannon is now called the Burster (the burst count setting keeps its name). Only the displayed names changed: the block, item and entity IDs stay the same, so burst cannons already placed in worlds, in inventories and in chests keep working. ([#77](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/77))
@@ -41,7 +46,6 @@ Work In Progress section is started.
 - Crossbow golems behave like iron golems with a player-made flag, and fletcher villagers restock their arrows in the morning. ([#43](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/43), [#48](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/48))
 - New advancement "Iron Sentry" for building a crossbow golem. ([#40](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/40))
 - Pillagers, Vindicators and Piglins can crew cannons, bursters and spewers. Right-click a cannon, multi-cannon or spewer with a spawn egg of a crewing mob to spawn it already manning the weapon (the egg is used up outside creative). ([#16](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/16), [#62](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/62))
-- Mortar: a cannon that lobs its shot in a high arc (45 to 85 degrees). It uses the cannon's ammo, gunpowder, power settings and menu, and its shells whistle on the way down. Seated players aim it by looking toward where the shell should land. Pillager and Piglin crews use it from up to 160 blocks away without line of sight, and only fire when the arc will land on the target. ([#64](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/64))
 - Right-click placed ammo (cannonball, spectral, fire, frost and wind bomb stacks) to take one piece back. ([#20](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/20))
 - A distant cannon sound, and the old crossbow golem item texture. ([#17](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/17))
 - Spewers accept modded fluids and have a drain slot. ([#7](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/7))
