@@ -1,4 +1,4 @@
-package net.luckystudios.datagen.types;
+package net.luckystudios.blockysiege.datagen.types;
 
 import net.luckystudios.BlockySiege;
 import net.minecraft.data.PackOutput;
