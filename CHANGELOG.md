@@ -20,12 +20,14 @@ Work In Progress section is started.
 - Crossbow golems can hang from ceilings: place the crossbow golem block against the underside of a block and the golem hangs upside down below it, aiming and firing from there. Placing it on a floor works as before. ([#71](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/71))
 - Armor trims for the cannon, multi-cannon and spewer (vanilla patterns and materials; the item icon shows the trim too), applied at a smithing table just like armor: put an armor trim smithing template, the weapon, and a trim material in the table. The trim shows on the weapon in the material's colors, is kept when the weapon is broken and picked up (it shows in the item tooltip), and can be stripped by right-clicking with shears. ([#72](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/72))
 - Hoppers, droppers and item pipes can insert arrows, fireworks and other valid ammo into a crossbow golem's base (nothing can be pulled back out). ([#74](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/74))
-- Crossbow golems now drop 1 to 4 iron nuggets and 0 to 2 arrows when they are killed (Looting adds more). The crossbow and ammo inside the golem still always drop, as before.
+- Crossbow golems now drop 1 to 4 iron nuggets and 0 to 2 arrows when they are killed (Looting adds more). The crossbow and ammo inside the golem still always drop, as before. ([#75](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/75))
 
 **Changed:**
+- The burst cannon is now called the Burster (the burst count setting keeps its name). Only the displayed names changed: the block, item and entity IDs stay the same, so burst cannons already placed in worlds, in inventories and in chests keep working. ([#77](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/77))
 
 **Fixed:**
 - Cannonballs (normal and spectral) no longer crash the game when they hit a Dynamic Trees branch or any other block that reads its hardness from its position. ([#70](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/70), fixes [#69](https://github.com/luckyowlstudios/luckys-blocky-siege/issues/69))
+- The game no longer crashes on startup when Blocky Siege is installed together with Lucky's Armory (or any other mod that has a `net.luckystudios.datagen.types` package). The NeoForge data generation code now lives in its own package (`net.luckystudios.blockysiege.datagen`), so the two mods no longer export the same package. Nothing changes in game. ([#79](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/79), fixes [#76](https://github.com/luckyowlstudios/luckys-blocky-siege/issues/76))
 
 # 7.0.0 (Beta)
 
@@ -37,7 +39,7 @@ Work In Progress section is started.
 - Repair a crossbow golem by right-clicking it with an iron ingot (heals 25 HP). ([#33](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/33), [#46](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/46))
 - Crossbow golems behave like iron golems with a player-made flag, and fletcher villagers restock their arrows in the morning. ([#43](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/43), [#48](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/48))
 - New advancement "Iron Sentry" for building a crossbow golem. ([#40](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/40))
-- Pillagers, Vindicators and Piglins can crew cannons, burst cannons and spewers. Right-click a cannon, multi-cannon or spewer with a spawn egg of a crewing mob to spawn it already manning the weapon (the egg is used up outside creative). ([#16](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/16), [#62](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/62))
+- Pillagers, Vindicators and Piglins can crew cannons, bursters and spewers. Right-click a cannon, multi-cannon or spewer with a spawn egg of a crewing mob to spawn it already manning the weapon (the egg is used up outside creative). ([#16](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/16), [#62](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/62))
 - Mortar: a cannon that lobs its shot in a high arc (45 to 85 degrees). It uses the cannon's ammo, gunpowder, power settings and menu, and its shells whistle on the way down. Seated players aim it by looking toward where the shell should land. Pillager and Piglin crews use it from up to 160 blocks away without line of sight, and only fire when the arc will land on the target. ([#64](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/64))
 - Right-click placed ammo (cannonball, spectral, fire, frost and wind bomb stacks) to take one piece back. ([#20](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/20))
 - A distant cannon sound, and the old crossbow golem item texture. ([#17](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/17))
@@ -50,11 +52,11 @@ Work In Progress section is started.
 **Changed:**
 - The hunger bar is now hidden while controlling a siege weapon, like the hotbar and experience bar. ([#63](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/63))
 - The ballista golem is now the crossbow golem, everywhere (classes, ids, names and assets). ([#32](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/32))
-- The cannon fires any block, and the burst cannon fires any item. Their tooltips now say so, and the spewer's says it shoots any liquid. ([#3](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/3), [#5](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/5), [#6](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/6))
+- The cannon fires any block, and the burster fires any item. Their tooltips now say so, and the spewer's says it shoots any liquid. ([#3](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/3), [#5](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/5), [#6](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/6))
 - The spewer's info (question mark) button is gone. ([#7](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/7))
 - The crossbow golem block no longer has a crafting recipe. Build the iron block, dispenser, log and carved pumpkin structure to get one (the block is still in the creative tab).
-- The burst cannon's projectiles fly further. ([#8](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/8))
-- Burst cannon bullets fired from firework stars follow the star's explosion effects. ([#14](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/14))
+- The burster's projectiles fly further. ([#8](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/8))
+- Burster bullets fired from firework stars follow the star's explosion effects. ([#14](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/14))
 - Cannonballs skim, bounce, roll and come to rest instead of sticking into the ground like arrows. ([#4](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/4), [#19](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/19))
 - Landed cannonballs break instantly in creative mode. ([#12](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/12))
 - Players now face the turret's aim direction when mounting it, instead of the turret snapping to where they looked. ([#10](https://github.com/luckyowlstudios/luckys-blocky-siege/pull/10))

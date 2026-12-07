@@ -1,4 +1,4 @@
-package net.luckystudios.datagen.types;
+package net.luckystudios.blockysiege.datagen.types;
 
 import com.google.gson.JsonElement;
 import com.mojang.serialization.JsonOps;

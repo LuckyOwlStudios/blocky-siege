@@ -1,10 +1,10 @@
-package net.luckystudios.datagen;
+package net.luckystudios.blockysiege.datagen;
 
 import net.luckystudios.BlockySiege;
-import net.luckystudios.datagen.types.ModDamageTypeTagsProvider;
-import net.luckystudios.datagen.types.ModBlockTagProvider;
-import net.luckystudios.datagen.types.ModItemTagProvider;
-import net.luckystudios.datagen.types.*;
+import net.luckystudios.blockysiege.datagen.types.ModDamageTypeTagsProvider;
+import net.luckystudios.blockysiege.datagen.types.ModBlockTagProvider;
+import net.luckystudios.blockysiege.datagen.types.ModItemTagProvider;
+import net.luckystudios.blockysiege.datagen.types.*;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;

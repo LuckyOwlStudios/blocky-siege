@@ -1,4 +1,4 @@
-package net.luckystudios.datagen.types;
+package net.luckystudios.blockysiege.datagen.types;
 
 import net.luckystudios.init.ModBlocks;
 import net.luckystudios.blocks.custom.cannon_ammo.AbstractCannonBallBlock;

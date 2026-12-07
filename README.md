@@ -17,7 +17,7 @@
 
 ## About
 
-Bring real siege warfare to Minecraft. Build cannons that hurl any block, burst cannons that spray any item, spewers that blast any liquid, volley racks that launch fireworks and arrows, and iron crossbow golems that guard your walls. Man them yourself, or watch Pillagers and Piglins turn them on your base.
+Bring real siege warfare to Minecraft. Build cannons that hurl any block, bursters that spray any item, spewers that blast any liquid, volley racks that launch fireworks and arrows, and iron crossbow golems that guard your walls. Man them yourself, or watch Pillagers and Piglins turn them on your base.
 
 > 📸 **[SCREENSHOT PLACEHOLDER: hero shot of a castle wall with a cannon, volley rack and crossbow golem]**
 
@@ -32,10 +32,10 @@ Shoots **any block**. Load it with cannonballs, bombs or anything else you can p
 
 ![Cannon](https://raw.githubusercontent.com/LuckyOwlStudios/blocky-siege/master/media/cannon.gif)
 
-### Burst Cannon
+### Burster
 Shoots **any item**, several at a time. Set the burst count in its menu. Fire it with firework stars and the bullets follow the star's explosion effects, so a volley can double as a fireworks display.
 
-![Burst Cannon](https://raw.githubusercontent.com/LuckyOwlStudios/blocky-siege/master/media/burst_cannon.gif)
+![Burster](https://raw.githubusercontent.com/LuckyOwlStudios/blocky-siege/master/media/burst_cannon.gif)
 
 ### Spewer
 Shoots **any liquid**, including modded fluids, from a tank you fill with buckets. It has a drain slot to empty it again. Water, lava and more become a stream you can aim and hold down.
@@ -75,7 +75,7 @@ A sentry for your walls, built **just like an iron golem**: an iron block base, 
 | **Wind Bomb** | Blasts mobs and blocks outward with a gust. |
 | **Explosive Keg / Barrel** | Fly as a primed barrel that blinks like TNT. |
 | **Any block** | Fire it from the cannon. |
-| **Any item** | Fire it from the burst cannon. |
+| **Any item** | Fire it from the burster. |
 | **Any liquid** | Fire it from the spewer. |
 
 Placed ammo can be taken back: **right-click** a stacked cannonball, spectral, fire, frost or wind bomb pile to pick up one piece.
@@ -86,8 +86,8 @@ Placed ammo can be taken back: **right-click** a stacked cannonball, spectral, f
 
 ## Mobs and villagers
 
-- **Siege crews.** Pillagers, Vindicators and Piglins man nearby cannons, burst cannons and spewers and use them against you. Turn it off with the `doSiegeWeaponCrews` game rule. A config option controls how far they search for weapons and whether they bring their own ammo.
-- **Siege Engineer.** A new villager profession that sells gunpowder, explosive barrels, cannonballs, cannons, burst cannons, volley racks and spewers for emeralds as they level up.
+- **Siege crews.** Pillagers, Vindicators and Piglins man nearby cannons, bursters and spewers and use them against you. Turn it off with the `doSiegeWeaponCrews` game rule. A config option controls how far they search for weapons and whether they bring their own ammo.
+- **Siege Engineer.** A new villager profession that sells gunpowder, explosive barrels, cannonballs, cannons, bursters, volley racks and spewers for emeralds as they level up.
 - **Banner patterns.** Boom and Fort patterns to fly over your fortress.
 
 ---
