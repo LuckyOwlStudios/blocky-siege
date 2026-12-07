@@ -32,7 +32,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         // Needs to add ModBlocks.CANNON_BARREL.get() to the loot table
         this.add(ModBlocks.CANNON.get(), createTrimmedWeaponDrop(ModBlocks.CANNON.get()));
         this.add(ModBlocks.MULTI_CANNON.get(), createTrimmedWeaponDrop(ModBlocks.MULTI_CANNON.get()));
-        this.add(ModBlocks.SPEWER_CANNON.get(), createTrimmedWeaponDrop(ModBlocks.SPEWER_CANNON.get()));
+        dropSelf(ModBlocks.SPEWER_CANNON.get());
         dropSelf(ModBlocks.VOLLEY_RACK.get());
         this.add(ModBlocks.EMBER_PILE.get(), noDrop());
         this.add(ModBlocks.FROST_PILE.get(), noDrop());

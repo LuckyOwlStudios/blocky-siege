@@ -42,7 +42,7 @@ public class ModItemModelProvider extends ItemModelProvider {
         // Blocks whose in-world model is hand-authored but whose item is a flat 2D icon
         this.trimmableItem(ModBlocks.CANNON.get().asItem());
         this.trimmableItem(ModBlocks.MULTI_CANNON.get().asItem());
-        this.trimmableItem(ModBlocks.SPEWER_CANNON.get().asItem());
+        this.basicItem(ModBlocks.SPEWER_CANNON.get().asItem());
         this.basicItem(ModBlocks.VOLLEY_RACK.get().asItem());
         this.basicItem(ModBlocks.CROSSBOW_GOLEM_BLOCK.get().asItem());
     }

@@ -4,8 +4,7 @@
       "type": "minecraft:paletted_permutations",
       "textures": [
         "blockysiege:trims/cannon_trim",
-        "blockysiege:trims/burst_cannon_trim",
-        "blockysiege:trims/spewer_trim"
+        "blockysiege:trims/burst_cannon_trim"
       ],
       "palette_key": "minecraft:trims/color_palettes/trim_palette",
       "permutations": {

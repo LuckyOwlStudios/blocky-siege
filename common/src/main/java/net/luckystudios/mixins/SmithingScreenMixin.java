@@ -4,7 +4,7 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import net.luckystudios.blocks.custom.shooting.AbstractShootingAimableBlockEntity;
 import net.luckystudios.blocks.custom.shooting.AbstractShootingBlock;
-import net.luckystudios.blocks.custom.shooting.volley.VolleyRackBlock;
+import net.luckystudios.init.ModBlocks;
 import net.minecraft.Util;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
@@ -50,8 +50,7 @@ public abstract class SmithingScreenMixin {
         ItemStack result = menu.getSlot(3).getItem();
         ItemStack stack = !result.isEmpty() ? result : menu.getSlot(1).getItem();
         if (stack.getItem() instanceof BlockItem blockItem
-                && blockItem.getBlock() instanceof AbstractShootingBlock
-                && !(blockItem.getBlock() instanceof VolleyRackBlock)) {
+                && (blockItem.getBlock() == ModBlocks.CANNON.get() || blockItem.getBlock() == ModBlocks.MULTI_CANNON.get())) {
             return stack;
         }
         return ItemStack.EMPTY;

@@ -1,7 +1,6 @@
 package net.luckystudios.blocks.custom.shooting.spewer;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import net.luckystudios.blocks.custom.shooting.WeaponTrimRenderer;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
 import net.luckystudios.BlockySiege;
@@ -64,10 +63,6 @@ public class SpewerCannonRenderer implements BlockEntityRenderer<SpewerBlockEnti
 		// Render full model from the root
 		model.setRotations(yawDeg, pitchDeg);
 		model.renderToBuffer(poseStack, vertexConsumer, packedLight, packedOverlay);
-		
-		// Armor trim overlay (same model again, drawn with the trim mask recolored by the trim material)
-		VertexConsumer trimConsumer = WeaponTrimRenderer.buffer(spewerCannonBlockEntity, "spewer_cannon", multiBufferSource);
-		if (trimConsumer != null) model.renderToBuffer(poseStack, trimConsumer, packedLight, packedOverlay);
 		poseStack.popPose();
 	}
 

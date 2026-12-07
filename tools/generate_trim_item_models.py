@@ -9,7 +9,7 @@ import json
 from PIL import Image
 
 MATERIALS = ["quartz", "iron", "netherite", "redstone", "copper", "gold", "emerald", "diamond", "lapis", "amethyst"]
-ITEMS = {"cannon": "cannon_trim", "multi_cannon": "burst_cannon_trim", "spewer_cannon": "spewer_trim"}
+ITEMS = {"cannon": "cannon_trim", "multi_cannon": "burst_cannon_trim"}
 RES = "common/src/main/resources/assets/blockysiege/"
 DISPLAY = {
     "ground": {"rotation": [0, 0, 0], "translation": [0, 2, 0], "scale": [0.5, 0.5, 0.5]},

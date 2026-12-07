@@ -11,16 +11,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "blockysiege:spewer_cannon",
-          "functions": [
-            {
-              "function": "minecraft:copy_components",
-              "include": [
-                "minecraft:trim"
-              ],
-              "source": "block_entity"
-            }
-          ]
+          "name": "blockysiege:spewer_cannon"
         }
       ],
       "rolls": 1.0
