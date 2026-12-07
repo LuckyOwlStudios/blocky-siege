@@ -42,6 +42,10 @@ public class BlockySiegeNeoForge {
         modEventBus.addListener(BlockySiegeNeoForge::registerAttributes);
         modEventBus.addListener(BlockySiegeNeoForge::registerCapabilities);
         NeoForge.EVENT_BUS.addListener(BlockySiegeNeoForge::addTrades);
+        NeoForge.EVENT_BUS.addListener((net.neoforged.neoforge.event.LootTableLoadEvent event) -> {
+            var pool = net.luckystudios.loot.ModChestLoot.poolFor(event.getName());
+            if (pool != null) event.getTable().addPool(pool.build());
+        });
         NeoForge.EVENT_BUS.addListener((AddReloadListenerEvent event) -> event.addListener(BlockProjectileBehaviorManager.INSTANCE));
     }
 
