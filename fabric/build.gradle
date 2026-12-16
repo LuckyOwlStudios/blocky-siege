@@ -41,3 +41,14 @@ loom {
         }
     }
 }
+
+// The shared mixin config lives in :common, so Loom does not always add its "refmap" entry to the copy that ends up in
+// the Fabric jar. Without it Fabric cannot translate Mojang names to intermediary in a normal install and the
+// game crashes at startup. NeoForge runs on Mojang names and needs no refmap, so only this jar gets the entry.
+processResources {
+    filesMatching("${mod_id}.mixins.json") {
+        filter { String line ->
+            line.trim().startsWith('"required"') ? line + "\n  \"refmap\": \"${mod_id}.refmap.json\"," : line
+        }
+    }
+}

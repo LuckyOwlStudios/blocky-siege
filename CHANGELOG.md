@@ -15,7 +15,8 @@ Work In Progress section is started.
 
 # Work In Progress (7.2.0)
 
-_Nothing yet._
+**Fixed:**
+- The Fabric version no longer crashes on startup with "Mixin ... FAILED during APPLY ... could not find any targets ... No refMap loaded". The Fabric jar's mixin configs now point at the mixin refmap, so Blocky Siege's mixins find their targets on a normal (non-development) install. Mixins in the shared config also no longer hard-crash the game if one target is missing; they log a warning instead. NeoForge was not affected.
 
 # 7.1.0
 

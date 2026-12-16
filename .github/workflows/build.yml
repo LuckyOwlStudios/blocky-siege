@@ -27,6 +27,16 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build --continue
 
+      - name: Check the Fabric jar has its mixin refmap
+        run: |
+          jar=$(ls fabric/build/libs/*.jar | grep -v -- '-sources' | head -1)
+          echo "Checking $jar"
+          unzip -l "$jar" | grep -i 'refmap\|mixins.json' || true
+          unzip -p "$jar" blockysiege.mixins.json | grep -q '"refmap"' || { echo "::error::blockysiege.mixins.json in the Fabric jar has no refmap entry"; exit 1; }
+          unzip -p "$jar" blockysiege.fabric.mixins.json | grep -q '"refmap"' || { echo "::error::blockysiege.fabric.mixins.json in the Fabric jar has no refmap entry"; exit 1; }
+          unzip -p "$jar" blockysiege.refmap.json | grep -q 'class_1309' || { echo "::error::blockysiege.refmap.json is missing or has no intermediary names"; exit 1; }
+          unzip -p "$jar" blockysiege.refmap.json | grep -q 'method_6078' || { echo "::error::refmap has no mapping for LivingEntity.die"; exit 1; }
+
       - name: Upload mod jars
         uses: actions/upload-artifact@v4
         with:
