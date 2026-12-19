@@ -46,6 +46,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.ArrowItem;
+import net.minecraft.world.item.BannerItem;
 import net.minecraft.world.item.CrossbowItem;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -83,12 +84,16 @@ public class CrossbowGolemEntity extends AbstractTurret implements CrossbowAttac
         super(entityType, level);
         // The crossbow it holds is the one stored in the block, which drops it; never drop a copy.
         this.setDropChance(EquipmentSlot.MAINHAND, 0.0F);
+        // A banner worn on its head always drops when the golem is destroyed.
+        this.setDropChance(EquipmentSlot.HEAD, 1.0F);
         this.lookControl = new SubLevelLookControl(this);
     }
 
     public CrossbowGolemEntity(Level level, BlockPos pos) {
         super(ModEntityTypes.CROSSBOW_GOLEM.get(), level, pos);
         this.setDropChance(EquipmentSlot.MAINHAND, 0.0F);
+        // A banner worn on its head always drops when the golem is destroyed.
+        this.setDropChance(EquipmentSlot.HEAD, 1.0F);
         this.lookControl = new SubLevelLookControl(this);
     }
 
@@ -425,6 +430,29 @@ public class CrossbowGolemEntity extends AbstractTurret implements CrossbowAttac
             this.heal(25.0F);
             this.playSound(SoundEvents.IRON_GOLEM_REPAIR, 1.0F, 1.0F + (this.random.nextFloat() - this.random.nextFloat()) * 0.2F);
             heldStack.consume(1, player);
+            return InteractionResult.sidedSuccess(this.level().isClientSide);
+        }
+        // A banner can be worn like a pillager captain wears one; sneak with an empty hand to take it off.
+        if (heldStack.getItem() instanceof BannerItem) {
+            ItemStack worn = this.getItemBySlot(EquipmentSlot.HEAD);
+            if (!this.level().isClientSide) {
+                this.setItemSlot(EquipmentSlot.HEAD, heldStack.copyWithCount(1));
+                this.playSound(SoundEvents.ARMOR_EQUIP_GENERIC.value(), 1.0F, 1.0F);
+                if (!player.getAbilities().instabuild) {
+                    heldStack.shrink(1);
+                }
+                if (!worn.isEmpty()) {
+                    this.spawnAtLocation(worn);
+                }
+            }
+            return InteractionResult.sidedSuccess(this.level().isClientSide);
+        }
+        if (heldStack.isEmpty() && player.isShiftKeyDown() && !this.getItemBySlot(EquipmentSlot.HEAD).isEmpty()) {
+            if (!this.level().isClientSide) {
+                player.getInventory().placeItemBackInInventory(this.getItemBySlot(EquipmentSlot.HEAD));
+                this.setItemSlot(EquipmentSlot.HEAD, ItemStack.EMPTY);
+                this.playSound(SoundEvents.ARMOR_EQUIP_GENERIC.value(), 1.0F, 1.0F);
+            }
             return InteractionResult.sidedSuccess(this.level().isClientSide);
         }
         BlockPos blockPosBelow = this.attachedPos();

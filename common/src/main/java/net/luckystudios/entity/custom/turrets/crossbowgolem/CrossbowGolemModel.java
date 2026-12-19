@@ -82,6 +82,12 @@ public class CrossbowGolemModel<T extends CrossbowGolemEntity> extends Hierarchi
         poseStack.popPose();
     }
 
+    /** Moves the pose stack to the turret's rotated frame, where the worn banner is mounted. */
+    public void translateToTurret(PoseStack poseStack) {
+        this.crossbow_golem.translateAndRotate(poseStack);
+        this.turret.translateAndRotate(poseStack);
+    }
+
     @Override
     public ModelPart root() {
         return this.root;

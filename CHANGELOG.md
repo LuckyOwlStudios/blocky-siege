@@ -15,6 +15,9 @@ Work In Progress section is started.
 
 # Work In Progress (7.2.0)
 
+**Added:**
+- Crossbow golems can wear a banner, like a pillager captain: right-click a golem with any banner to stand it on the back of its turret (it turns with the turret, shows its patterns, and hangs underneath on a ceiling golem). Swapping returns the old banner, sneaking with an empty hand takes it off, and it drops if the golem is destroyed. Suggested by Rubicon on Discord.
+
 **Fixed:**
 - The Fabric version no longer crashes on startup with "Mixin ... FAILED during APPLY ... could not find any targets ... No refMap loaded". The Fabric jar's mixin configs now point at the mixin refmap, so Blocky Siege's mixins find their targets on a normal (non-development) install. Mixins in the shared config also no longer hard-crash the game if one target is missing; they log a warning instead. NeoForge was not affected.
 
