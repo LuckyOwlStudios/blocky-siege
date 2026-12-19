@@ -15,6 +15,7 @@ public class CrossbowGolemRenderer extends MobRenderer<CrossbowGolemEntity, Cros
         super(pContext, new CrossbowGolemModel<>(pContext.bakeLayer(CrossbowGolemModel.LAYER_LOCATION)), 0.5F);
         this.addLayer(new CrossbowGolemCrackinessLayer(this));
         this.addLayer(new CrossbowGolemFireRingLayer(this));
+        this.addLayer(new CrossbowGolemBannerLayer(this));
     }
 
     @Override
