@@ -95,7 +95,8 @@ public abstract class AbstractShootingBlock extends AbstractAimableBlock impleme
         boolean canShoot = shootingAimableBlockEntity.canShoot();
         if (hasPower && canShoot && !isPowered) {
             triggerBlock(state, level, pos);
-            level.setBlock(pos, state.setValue(LIT, true), 3);
+            // Re-read the state: triggerBlock may have changed it (e.g. TRIGGERED), and the stale one would undo that
+            level.setBlock(pos, level.getBlockState(pos).setValue(LIT, true), 3);
         } else if (!hasPower && isPowered) {
             level.setBlock(pos, state.setValue(LIT, false), 3);
         }
